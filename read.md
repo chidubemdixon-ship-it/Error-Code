@@ -1,0 +1,2 @@
+// The AI prompt I used
+"This pricing card has layout bugs and unresponsive buttons. Find and fix all HTML/CSS errors, make the button interactive with a visible hover/active state, make the layout mobile responsive using max-width instead of a fixed width, and then refactor it into a reusable JavaScript component Card(title, price, features) that can render multiple pricing cards from data instead of hardcoded HTML."
